@@ -1,0 +1,1 @@
+##Yapay zeka platformlarından bulutların üstünde uçan kedi görseli oluşturmuştuk##
